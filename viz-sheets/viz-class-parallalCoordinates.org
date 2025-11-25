@@ -1,0 +1,11 @@
+* Coordonnées parallèles
+Montre en simultané la valeur et la relation de catégories hétérogènes pour plusieurs systèmes. [cite:@jonathanschwabishRelationship2021] Permet de valoriser la valeur. [cite:@alansmithLexiqueVisuel]
+
+Pratique pour observer les schémas et relations entre les systèmes. [cite:@mikeyiHowChooseRight2020] Ce graphique est plus efficace pour explorer des jeux de données que pour les présenter à un audimat. [cite:@sosulskiGraphics2019]
+
+Chaque axes de catégories peut avoir sa propre échelle. Cela représente mieux les valeurs de chaque catégorie mais cela implique également de bien labeliser les axes pour distinguer leurs échelles. [cite:@jonathanschwabishRelationship2021]
+
+Afficher un grand nombre de jeux de données sur un même graphe risque de le rendre illisible. [cite:@jonathanschwabishRelationship2021] Dans ce cas il convient d'utiliser une palette de couleur de mise en évidence et de selectionner un ou deux jeux de données à mettre en avant.
+
+Lors de l'exploration d'un jeu de donnée à travers une interface informatique, il convient de mettre en avant la ligne pointée par l'utilisateur et de labeliser chaque points de catégorie avec la valeur associé. [cite:@sosulskiGraphics2019]
+

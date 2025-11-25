@@ -1,0 +1,6 @@
+* Barre empilée
+#+subtitle: sous titre 1
+
+Représente le total de chaque catégorie et la proportion de leurs composantes. Les composantes doivent être homogènes. Si les proportions sont plus importantes que les totaux, considérer d'utiliser l'affichage empilée à 100%. [cite:@mikeyiHowChooseRight2020]
+
+Seule la catégorie ayant sa base à 0 sera facile à comparer pour le lecteur car les autres ne partagent pas la même base.[cite:@jonathanschwabishComparingCategories2021] Il est préférable de tracer chaque diagramme de barre dans un grapgique distinct et des les disposer en matrice de graphique. [cite:@jonathanschwabishComparingCategories2021]

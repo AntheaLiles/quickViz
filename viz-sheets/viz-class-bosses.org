@@ -1,0 +1,3 @@
+* Bosses
+Affiche l'évolution d'un classement entre différents jalons [cite:@mikeyiHowChooseRight2020;@alansmithLexiqueVisuel]. Ce graphique n'affiche pas les valeurs sous-jacente mais uniquement le positionnement de la catégorie dans le classement [cite:@jonathanschwabishTime2021]. Si la valeur source est également à représenter, ce graphique peut se transformer en graphique en ruban, combinant les disposition du graphique en bosse avec celles du graphique de Sankey [cite:@jonathanschwabishTime2021].
+

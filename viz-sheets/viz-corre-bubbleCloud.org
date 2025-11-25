@@ -1,0 +1,5 @@
+* Nuage de bulle
+Il s'agit d'un nuage de point dont la taille des bules est utilisé pour représenter une troisieme valeur quantitative. [cite:@alansmithLexiqueVisuel]
+
+
+

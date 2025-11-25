@@ -1,0 +1,10 @@
+* Carte de température
+Représentation graphique d'une table de valeur homogène. [cite:@sosulskiGraphics2019]
+Intéressante pour afficher une tendance lorsqu'un très grand nombre d'information est impliqué.
+
+Ce graphique utilise les couleurs de la palette thermique [[fig:Pal-t]].
+
+L'organisation des catégories changeant la forme de la matrice de température, il convient de retenir une organisation par valeur croissante ou décroissante à une colonne donnée. Il convient de signaler cette configuration au lecteur. [cite:@wilkeVisualizingAmounts2019]
+
+L'emplois de solutions d'intéractivité permet une meilleure découverte des données affichées.
+

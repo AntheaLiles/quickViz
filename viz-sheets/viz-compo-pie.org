@@ -1,0 +1,39 @@
+* Pie chart (camembert) et donut
+
+Diagramme standard, difficile à lire. [cite:@alansmithLexiqueVisuel]
+Limiter à 5 (4?) entrées maximum [cite:@mikeyiHowChooseRight2020]
+
+Ce graphique doit être limité à l'illustration d'un état donnée. Il est important de garder à l'esprit que ce graphique ne donne qu'une représentation et n'est pas adapté à l'affichage de valeurs précises. [cite:@jonathanschwabishParttowhole2021]
+
+Le camembert permet d'accentuer l'appartenance d'une partie individuelle à un ensemble homogène et complet. Il illustre parfaitement des fractions simples.[cite:@wilkeDirectoryVisualizations2019] Les quantités n'ont pas leurs place dans un camembert, ce sont les fractions (taux, pourcentages) qui y sont illustrés. Ainsi, l'ensemble des valeurs constituante sont strictement égale à 100% du total.[cite:@wilkeVisualizingAmounts2019] Il représente plus efficacement les parts dont les angles sont familiers aux lecteurs soit respectivement 90°, 180° et 240° pour les taux 25%, 50% et 75%.
+
+Ce graphine n'est pas adapté à ces cas de figure :
+- les parts sont de tailles similaires,[cite:@sosulskiGraphics2019]
+- Il y a beaucoup de catégories à afficher pour atteindre l'objectif du message,
+- il y a une comparaison entre deux graphiques à réaliser,[cite:@jonathanschwabishParttowhole2021]
+- il y a un changement entre plusieurs états.[cite:@wilkeDirectoryVisualizations2019]
+
+Il convient de :
+- Arranger les parts par orgre de valeur croissant en commençant à '12h'. [cite:@jonathanschwabishParttowhole2021]
+- Utiliser un espace vide entre chaque part pour les faire resortir, [cite:@sosulskiGraphics2019]
+- Utiliser une palette de couleur de mise en évidence pour faire ressortir une seule part ou,
+- Utiliser une palette de couleur pour faire resortir deux parts,
+- Apposer les labels directement sur les parts au moyen d'étiquette. [cite:@sosulskiGraphics2019]
+
+Les parties n'étant pas mises en avant peuvent être agrégée en une catégories "autres". Leurs informations ne servant pas à appuyer le message du graphique. [cite:@jonathanschwabishParttowhole2021]
+
+Dans le cas ou une seule partie de l'ensemble est mise en avant, il est à considérer l'utilisation d'un marqueur. Le camembert n'apportant aucune information particulière à votre propos.
+
+Il n'est pas encore clairement établis si la comparaison des valeurs est réalisé par la perception des angles ou par la perception des longueurs d'arcs des différentes parties.[cite:@jonathanschwabishParttowhole2021]
+
+Ce diagramme possède un avantage majeur au regard des autres modes de représentation des parties d'un ensemble, il est très populaire et ainsi accessible à usager. [cite:@jonathanschwabishParttowhole2021] Il est également reconnu que les formes circulaires attirent l'intéret des utilisateurs.[cite:@jonathanschwabishParttowhole2021]
+
+Dans un graphique en donut, les valeurs sont à comparer en fonction des longueurs d'arcs.
+
+Comme le diagramme circulaire, le centre peut être utilisé pour afficher un total ou encore une icone. [cite:@alansmithLexiqueVisuel]
+
+# avantage de l'iconographie ?
+
+# avantage de l'estétique ?
+
+Il est, autrement, en tout point similaire aux camembert.

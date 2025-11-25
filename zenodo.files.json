@@ -1,0 +1,19 @@
+{
+  "out/quickviz-concept.pdf": {
+    "title": "quickViz : Méthode de sélection, configuration et validation des représentations graphiques des corpus d'informations.",
+    "description": "Document conceptuel présentant les objectifs, hypothèses, périmètre et fondements théoriques de la représentation visuelle des corpus d'informations. Ce texte introduit les motivations ergonomiques et les liens avec l'Ecological Interface Design.",
+
+    "keywords": [
+      "quickViz",
+      "concept",
+      "foundations",
+      "Requirements",
+      "Ecological Interface Design",
+      "HCI"
+    ],
+
+    "language": "fra",
+
+    "publication_type": "report"
+  }
+}

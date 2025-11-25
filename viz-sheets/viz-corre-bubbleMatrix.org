@@ -1,0 +1,8 @@
+* Matrice de bulle
+Ce graphique est une version aggrégée du nuage de bulle et le la matrice de température.
+
+Il simplifie la visualisation des relations entre un couple de variable. A réserver pour un usage d'exploration de donées. [cite:@sosulskiGraphics2019] La taille des bules représente la force de la corrélation. Cette force est la représentation du coefficient de Pearson. [cite:@jonathanschwabishRelationship2021]
+
+La couleur peut être utilisée pour distinguer les catégories (à vérifier). Elle peut être également utilisée comme double encodage de la correlation (à vérifier).
+
+Le tableur associée est une matrice de correlation organisant les valeurs de coefficient de Pearson.

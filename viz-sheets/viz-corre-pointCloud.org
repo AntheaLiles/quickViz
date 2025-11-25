@@ -1,0 +1,23 @@
+* Nuage de point
+
+Représente la relation entres deux variables continues. [cite:@alansmithLexiqueVisuel]
+La couleur est la meilleure façon de distinguer les catégories.[cite:@stephenfewComponentlevelGraphDesign2012] Pour cela, utilisez la pallette catégorique ([[fig:Pal-c]])
+
+Dans un maximum de 3 catégories de données, il est possible d'utiliser un double encodage combinant une forme et une couleur.[cite:@andreaskrauseBestPracticesData2024]
+
+les formes recommandées sont :
+
+#+caption: Formes des points de données
+#+name: fig:formes
+#+attr_latex: :width 3.2cm :float nil
+[[~/Researchs/quickViz/img/formes.pdf]]
+
+Leur avantage est qu'elles n'ont pas de connotation intuitive.[cite:@andreaskrauseBestPracticesData2024] (retirer la croix?)
+
+Si des milliers de point de données sont à afficher, il est préférable d'utiliser soit :
+- des cercles ouverts,
+- des petits cercles,[cite:@stephenfewComponentlevelGraphDesign2012]
+- des cercles avec une transparence.[cite:@stephenfewComponentlevelGraphDesign2012]
+
+  Cela permet de limiter le masquage des points de données par surimposition. [cite:@andreaskrauseBestPracticesData2024]
+

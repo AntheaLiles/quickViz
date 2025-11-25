@@ -1,0 +1,40 @@
+* Histogramme
+Utilisé pour afficher la fréquence d'une variable simple regroupée en intervale de fréquence (agrégat).[cite:@sosulskiGraphics2019] Il affiche ainsi une distribution statistique de donnée. Il n'y a pas d'espace entre deux barres (ratio 1:0) ce qui permet de favoriser la forme de la distribution. [cite:@alansmithLexiqueVisuel]
+
+# #+caption: Composition d'un histogramme
+# #+name: fig:Compo-histogram
+# #+attr_latex: :float nil
+# [[~/Researchs/quickViz/img/histogram-compo.pdf]]
+
+La nature du graphique (barre) implique un calcul d'agrégat pour chaque barre. [cite:@wilkeVisualizingDistributionsHistograms2019] La largeur de l'agrégat est à évaluer par le concepteur au regard du niveau de détail souhaité.[cite:@wilkeVisualizingDistributionsHistograms2019]
+
+# #+caption: Sélection des rêgles de définitions des agrégats
+# #+name: fig:histo-agregats
+# #+attr_latex: :float nil
+# [[~/Researchs/quickViz/img/histogram-agregats.pdf]]
+
+L'utilisation d'un histogramme permet d'identifier des schémas de distributions tels que définis dans la figure [[fig:Patterns-histogram]]. [cite:@jonathanschwabishDistribution2021]
+Ces schémas sont dit :
+- *Incliné à gauche* lorsque les données sont majoritairement sur la gauche du graphique,
+- *Incliné à droite* lorsque les données sont majoritairement sur la droite du graphique,
+- *Symétrique* quand il y a approximativement égal de valeurs de chaque coté d'une valeur centrale,
+- *Bimodale* lorsque deux pics de valeurs sont constatables,
+- *Multimodale* lorsque plus de deux pics de valeurs sont constatables,
+- *Uniforme* quand toutes les valeurs sont distribuées de façon globalement homogène.
+
+#+caption: Illustration des formes remarquables d'un histogramme
+#+name: fig:Patterns-histogram
+#+attr_latex: :float nil
+[[~/Researchs/quickViz/img/histogram-patterns.pdf]]
+
+# Les variantes de l'histogrammes :
+# #+caption: Illustration des variantes de l'histogramme
+# #+name: fig:Variantes-histogram
+# #+attr_latex: :float nil
+# [[~/Researchs/quickViz/img/histogram-variantes.pdf]]
+
+L'histogramme n'est pas adapté aux cas suivant :
+- l'affichage de l'ensemble des valeurs, pour cela il convient d'utiliser une [[courbe de densité]]. [cite:@wilkeVisualizingDistributionsHistograms2019]
+- s'il y a peu de valeurs dans le jeu de données, [cite:@weissgerberBarLineGraphs2015] préférez l'utilisation d'une [[bande de valeur]].
+- l'affichage de plusieurs distributions,[cite:@wilkeVisualizingDistributionsHistograms2019] utilisez une décomposition en [[matrice de graphique]].
+

@@ -1,0 +1,3 @@
+* Carte de fréquentation
+Excellente visualisation pour suivre la fréquence d'une activité. Favorise la quantité à la qualité (exemple : github). [cite:@alansmithLexiqueVisuel]
+

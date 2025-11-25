@@ -1,0 +1,10 @@
+* Jauge
+Les jauges sont des représentations familières et facile à lire. [cite:@jonathanschwabishComparingCategories2021] En ce sens, elles sont pertinente pour afficher des données. Cependant, il convient de s'intéresser particulièrement à leurs représentation métaphorique. Les graphiques en jauge étant un skeumorphisme, leurs utilisation est probablement plus pertinente pour l'affichage d'information pour lesquelles elles sont utilisées dans le monde physique.
+
+Cela concerne par exemple :
+- L'affichage d'une vitesse instantanée,
+- L'affichage d'une pression instantanée et par extension,
+- L'affichage d'un niveau dans un réservoir.
+
+Pour tout autre usage, et considérant la difficulté humaine d'interprétation d'une valeur en comparant des angles ainsi que le manque d'options pertinentes pour ajouter des informations qualitatives sur les jauges, il convient d'utiliser un graphique en Tiret.
+

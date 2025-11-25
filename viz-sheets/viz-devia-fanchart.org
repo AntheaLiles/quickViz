@@ -1,0 +1,2 @@
+* Eventail
+Utilisé pour montrer l'incertitude des projections futures. [cite:@alansmithLexiqueVisuel]

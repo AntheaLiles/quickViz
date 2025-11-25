@@ -1,0 +1,4 @@
+* Big Ass Number (BAN)
+
+Affiche une valeur simple, plus pertinent lorsqu'associé à une tendance sur une période donnée [cite:@mikeyiHowChooseRight2020].
+

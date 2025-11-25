@@ -1,0 +1,19 @@
+* Sankey
+Créé par : Matthew Henry Phineas Riall Sankey (1898)
+
+L'épaisseur représente la part d'un évènement. Chaque flèche représente l'entrée ou la sortie d'élément sur le système étudié. [cite:@mikeyiHowChooseRight2020]
+
+Les changements sont liés à une évolution temporelle et à l'association de catégories. La force de ce graphique est qu'aucun de ces deux aspect ne pévaut sur l'autre. [cite:@jonathanschwabishComparingCategories2021]
+
+Très utile pour représenter les flux entre des catégories ou entre des états. [cite:@jonathanschwabishComparingCategories2021]
+
+Il convient néanmoins de limiter le nombre de catégorie  affiché pour maintenir un bon niveau de lisibilité. [cite:@jonathanschwabishComparingCategories2021]
+
+Variante : "Echanges, corde"
+
+Illustre les flux bidirectionnels et le gagnant net dans une matrice. [cite:@alansmithLexiqueVisuel]
+
+Dans la mesure du possible, il convient de flécher le sens du flux.
+
+Ce diagramme incite les utilisateurs à l'explorer plus en détail. [cite:@jonathanschwabishRelationship2021]
+

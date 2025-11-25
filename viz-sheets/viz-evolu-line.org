@@ -1,0 +1,25 @@
+* Ligne
+Inventé par Playfair en 1786 [cite:@sosulskiBecomingVisual2019]
+Représentation graphique standard et famillière pour la représentation des séries temporelles. [cite:@alansmithLexiqueVisuel,@Schwabish2021p86]
+
+Les lignes relient chaque point de mesure. Pour de grands jeux de données, il convient d'utiliser une ligne lissée sur l'ensemble du graphique plutot qu'une ligne brisée par chaque point de donnée. [cite:@wilkeDirectoryVisualizations2019]
+
+La base des ordonnées doit être égale ou inférieure à la plus faible valeur affichée. [cite:@wongWallStreetJournal2010]
+
+Il n'existe pas de rêgle stricte quand à la limite de séries affichables sur un graphique.[cite:@jonathanschwabishTime2021] Il convient de s'intéresser à la perception du lecteur recherché par le concepteur pour arbitrer les choix : [cite:@jonathanschwabishTime2021]
+- En cas d'impression, limiter le nombre de lignes simultanées à 4 au maximum, [cite:@wongWallStreetJournal2010]
+- Si l'interraction est possible avec le graphique, il est possible de tracer toutes les lignes dans un même graphique à condition d'utiliser un système de mise en évidence,[cite:@jonathanschwabishTime2021]
+- Ces cas échouant, séparez les lignes et tracez une [[matrice de graphique]].
+
+Ne pas utiliser ce graphique pour essayer d'illustrer une différence entre deux courbes. [cite:@jonathanschwabishTime2021]
+
+Les axes doivent être labelisé (obligatoirement le titre de la série, optionnellement la valeur finale) directement en fin de ligne, à droite du graphique. [cite:@andreaskrauseBestPracticesData2024;@sosulskiGraphics2019]
+
+Il est possible de mettre en évidence un point spécifique en utilisant un symbole (de préférence un cercle plein) et en y apposant une étiquette affichant \(f(x)=y\).
+
+La distinction des séries est plus efficace en utilisant des teintes différentes. Dans ce cas, il convient également d'utiliser des tons différents pour assurer le maintiens des distinctions si le graphique est imprimé en nuance de gris. [cite:@stephenfewComponentlevelGraphDesign2012]
+Il convient également de n'utiliser que des lignes continues pour les tracés. [cite:@stephenfewComponentlevelGraphDesign2012]
+L'utilisation de symboles comme éléments différenciants entre les séries n'est pas pertinent. [cite:@stephenfewComponentlevelGraphDesign2012]
+
+La plage allant de la plus petite à la plus grande valeur occupe entre 70 et 80% de l'espace vertical dans le graphique.[cite:@mikecisnerosWhatLineGraph2024]
+

@@ -1,0 +1,12 @@
+* Bullet-Point
+
+selont Schwabish : inventé par Few
+
+La valeur actuelle mesurée ou calculée est observée au moyen d'une barre horizontale constrastant avec l'arrière plan. [cite:@jonathanschwabishComparingCategories2021]
+La valeur cible est représenté par une ligne verticale. [cite:@alansmithLexiqueVisuel]
+L'arrière plan expose 3 zones dites qualitative et associées à des notions de performance (eg. inférieur, moyen, bon). [cite:@sosulskiGraphics2019]
+
+Editer une série de tirets permet d'exposer au lecteur diverses comparaisons tout en restant compacte. [cite:@jonathanschwabishComparingCategories2021]
+
+Cette représentation est notamment pertinente lors de la réalisation d'un benchmark. [cite:@mikeyiHowChooseRight2020]
+# Définir benchmark

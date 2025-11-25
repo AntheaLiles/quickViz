@@ -1,0 +1,5 @@
+* Voronoi
+
+Semblable à un diagramme de bulle mais transformées en zones dont l'ensemble des points de chacune est plus proche du centre de sa zone que de tout autre centroïde. [cite:@alansmithLexiqueVisuel]
+
+Il est très pertinent pour illustrer les parties d'un ensemble lorsque de nombreuses sous-catégories sont à afficher. [cite:@jonathanschwabishParttowhole2021] En ce sens, il est préféré aux camenberts.

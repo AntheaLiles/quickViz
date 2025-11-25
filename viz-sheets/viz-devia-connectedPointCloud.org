@@ -1,0 +1,15 @@
+* Nuage de point connecté
+Ce graphique est utilisé pour représenter les mouvements entre des étapes. Il permet d'identifier des schémas de progressions comme des cycles et des irrégularités qui seraient difficiles de remarquer autrement. [cite:@wilkeVisualizingTimeSeries2019]
+
+Lors de l'utilisation de ce type de graphique, il convient d'indiquer la direction ainsi que la temporalité étudiée. [cite:@wilkeVisualizingTimeSeries2019]
+
+Pour souligner la direction de l'évolution entre deux points il est possible de :
+- Flécher la direction de l'évolution entre deux points si les points sont bien espacés et qu'un seul jeu de donnée est affiché, [cite:@jonathanschwabishComparingCategories2021]
+- Utiliser un gradiant de couleur du plus clair vers le plus foncé.[cite:@wilkeVisualizingTimeSeries2019]
+
+La temporalité devrait être indiquée dans le titre du graphique ou au moyen d'éléments de l'interface utilisateur.
+
+Comme ce graphique sert à synthétiser des variations de valeurs, il est préférable de l'utiliser pour afficher des jeux de données dont la variation n'est pas mesurée régulièrement pour éviter d'avoir trop de points à relier et donc d'éviter de créer un graphique trop encombré. [cite:@jonathanschwabishComparingCategories2021]
+
+Un exemple d'utilisation du nuage de point connecté : `https://share.stateofjs.com/share/prerendered?localeId=en-US&surveyId=state_of_js&editionId=js2024&blockId=tools_arrows&params=&sectionId=libraries`
+

@@ -1,0 +1,16 @@
+* Ligne de crête
+Ce graphique représente des courbes de densité séparées par un offset et est utilisé pour comparer la distribution d'une vrariable entre des catégories. [cite:@wilkeVisualizingManyDistributions2019] Parfait lorsque les schémas de distributions sont bien distincts entre les groupes. [cite:@mikeyiHowChooseRight2020] Cela évite que les courbes de densités des catégories s'entrevêchent.[cite:@jonathanschwabishDistribution2021]
+
+Ce graphique se met très bien à l'échelle de grands jeux de données. [cite:@wilkeVisualizingManyDistributions2019]
+
+Il est adapté à :
+- la comparaison des changements de distributions à travers le temps [cite:@wilkeDirectoryVisualizations2019] associé à un gradiant de couleur pour diriger le regard vers la distribution la plus récente, [cite:@jonathanschwabishDistribution2021]
+- la comparaison des évolutions de deux tendances à travers le temps. [cite:@wilkeVisualizingManyDistributions2019] associé à une palette de couleur binaire.
+
+L'axe des absysses affiche la valeur de réponse et l'axe des ordonnées affiche les catégories. [cite:@wilkeVisualizingManyDistributions2019]
+
+Il convient de classer les catégories suivant un ordre logique. [cite:@jonathanschwabishDistribution2021] Voir (insérer renvois ici vers l'explication de la logique de classement de catégories)
+
+Il est possible d'afficher les barres d'erreurs dans les lignes de crêtes. Ce mode de représentation s'appel un "demi-oeil". [cite:@wilkeVisualizingUncertainty2019]
+
+Il est possible d'afficher les nuages de points dont l'estimation de la courbe de densité est issue. Ceux-ci sont affichés en dessous des courbes de densité. Cette forme de représentation est appelé "Nuage de pluie". (ref: Micah Allan ou Schwabish2021p212) Cette représentation offre à la fois une représentation générique et une visualisation précise des données. [cite:@jonathanschwabishDistribution2021] Bien que cette représentation soit très efficace, elle n'est pas très répendue. [cite:@jonathanschwabishDistribution2021] Il faut être vigilent à bien expliquer son fonctionnement lors de son utilisation dans un rapport. Dans le cas d'un nuage de pluie, il faut faire attention à ce que les points de données n'entre pas en surimposition avec les courbes de densitées tracées en dessous.

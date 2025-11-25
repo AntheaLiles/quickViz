@@ -1,0 +1,6 @@
+* Arbre de mot
+Représente les liens sémantiques.
+Utilisé pour classifier les réponses textuelles d'une enquête.(voir Paige Jarreau)
+Utilisé pour illustrer l'usage des mots dans un texte.(voir Martin Wattenberg & Fernanda Viegs 2007)
+La taille des mots représente la fréquence de leurs usages. [cite:@jonathanschwabishQualitative2021]
+

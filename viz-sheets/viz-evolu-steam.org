@@ -1,0 +1,5 @@
+* Ruisseau
+Vérifier la métaphore liée au nom
+
+A privilégier lorsque la visualisation des changements en proportions au fil du temps est plus importante que les valeurs individuelles. [cite:@alansmithLexiqueVisuel]
+

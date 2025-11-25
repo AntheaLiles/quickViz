@@ -1,0 +1,4 @@
+* Pareto
+Ce type de graphique montre la relation entre les valeurs quantitatives de catégories organisées en colonne ordonnée et la valeur cumulée affichée en ligne brisée. Le premier point de la ligne vérifiant \(\tau\geq80\%Total\) est affichée. La zone précédent ce point est mise en évidence.
+Est utilisé pour illustrer les éléments important dans un système qualité.
+

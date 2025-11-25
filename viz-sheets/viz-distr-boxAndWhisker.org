@@ -1,0 +1,13 @@
+* Boite à moustache
+Résume les distributions multiples en montrant la médiane et l'étendue des données. [cite:@alansmithLexiqueVisuel]
+
+Ce graphique est plus efficace lorsqu'il y a de nombreuses mesures pour une entrée et que leur distribution doit être représentée (eg : mesure médiane, basse, haute, incertitude...). [cite:@mikeyiHowChooseRight2020]
+
+Les lignes s'étendant au dessus et en dessous sont appelées les moustaches. [cite:@wilkeVisualizingManyDistributions2019]
+
+*Voir trx de son inventeur : John W. Tukey*
+
+Il est possible d'afficher la position d'un point précis du jeu de donnée sous-jacent. (couleurs mise en évidence ?)
+
+Les boites à moustaches suivent les dispositions graphiques des barres ordonnées. [cite:@stephenfewComponentlevelGraphDesign2012]
+

@@ -1,0 +1,36 @@
+* Ordonned bars (barres ordonnées)
+
+* Généralités
+Les catégories sont ordonnées par décroissance de leurs valeurs de quantité[cite:@jonathanschwabishComparingCategories2021] sauf si les catégories on un autre ordre logique (eg. temporel). Dans ce second cas, cet ordre doit être utilisé pour la construction du graphique. [cite:@wilkeVisualizingAmounts2019]
+
+*Note: si catégories temporelles, utiliser un histogramme?*
+
+Lorsqu'un ordre de classement est à afficher, l'utilisation d'un graphique horizontal est à privilégier. [cite:@andreaskrauseBestPracticesData2024]
+
+*William Playfair (1786) pionnier de l'utilisation de ce type de graph ?*
+
+Les barres doivent être affichées à l'horizontal s'il y a beaucoup de valeurs à afficher ou si les labels des catégories s'entrevêchent. [cite:@alansmithLexiqueVisuel;@sosulskiGraphics2019;@wilkeVisualizingAmounts2019;@stephenfewComponentlevelGraphDesign2012;@jonathanschwabishComparingCategories2021]
+
+Il convient de maintenir l'affichage vertical du graphique si les catégories affichées sont des unitées temporelles. [cite:@stephenfewComponentlevelGraphDesign2012]
+
+Ce graphique est plus lisible pour un nombre limité d'entrées. [cite:@mikeyiHowChooseRight2020]
+
+L'espace entre deux barres est égal à la moitié de la largeur d'une barre (ratio 1:0.5). Les barres ont toutes la même largeur. [cite:@stephenfewComponentlevelGraphDesign2012]
+
+Utiliser une couleur homogène à l'ensemble des barres. Une couleur de contraste peut être utilisée pour mettre en évidence certaines catégories.
+
+Ne pas utiliser de motifs de remplissage. Les barres doivent être remplies par un solide coloré. [cite:@stephenfewComponentlevelGraphDesign2012]
+
+Ne pas utiliser de bordures de barres. Ces dernières doivent naturellement contraster avec l'arrière plan.
+
+Si de grands écarts de valeurs empêchent la bonne visualisation des écarts sur une partie du graphique, il est recommendé d'ajouter un second graphique en barre ordonnée n'affichant pas les catégories aux grandes valeurs. [cite:@jonathanschwabishComparingCategories2021]
+
+Ne pas afficher de séparateurs au niveau des catégories, les barres remplissent elles même ce rôle, associées aux espaces entres elles. [cite:@jonathanschwabishComparingCategories2021]
+
+Pour les petits graphiques statiques, il convient d'apposer directement un label à chaque barre contenant la valeur de celles-ci. Par cette action, il convient également de masquer l'axe des absysses. [cite:@jonathanschwabishComparingCategories2021]
+
+Pour les graphiques dynamiques, interractifs ou de grande largeur, il convient d'afficher des lignes d'aide à la lecture en projection des repères de l'axe des valeurs. Ces lignes doivent être faiblement contrastées et être tracées en arrière plan des barres. [cite:@jonathanschwabishComparingCategories2021]
+
+Ne pas segmenter les barres. [cite:@jonathanschwabishComparingCategories2021]
+
+Ne pas ajouter d'iconographie aux barres. [cite:@tranDiscoveringAccessibleData2024]
