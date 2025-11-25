@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Citez ce travail comme suit."
-title: "quickDoc: Méthode de sélection, configuration et validation des représentations graphiques des corpus d'informations"
-version: "0.3.0"
+title: "quickViz"
+version: "0.0.0"
 date-released: YYYY-MM-AA
 authors:
   - family-names: "Pierre"
@@ -11,4 +11,4 @@ license: "CC-BY-4.0"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.xxxxxx"   # ajouté après première release
-keywords: [quickDoc, EID, HCI, lightweight markup language]
+keywords: [quickViz, EID, HCI, Data visualisation]

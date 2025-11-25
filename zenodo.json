@@ -1,6 +1,6 @@
 {
-  "title": "quickMov: Research Corpus",
-  "description": "Corpus de travaux de recherche autour du cadre d'intéraction humain-machine par l'emplois de racourcis claviers, quickMov, incluant documents de concept, analyses, résultats et spécifications. Chaque fichier PDF est archivé de manière indépendante avec son propre DOI de version.",
+  "title": "quickViz: Research Corpus",
+  "description": "Corpus de travaux de recherche autour de la représentation graphique des corpus d'informations, incluant documents de concept, analyses, résultats et spécifications. Chaque fichier PDF est archivé de manière indépendante avec son propre DOI de version.",
 
   "upload_type": "publication",
   "publication_type": "workingpaper",
@@ -19,14 +19,14 @@
     "User Centered Design",
     "Ecological Interface Design", 
     "Human-Computer Interaction", 
-    "Keyboard shortcuts"
+    "Data visualisation"
 ],
 
   "language": "fra",
 
   "related_identifiers": [
     {
-      "identifier": "https://github.com/AntheaLiles/quickMov",
+      "identifier": "https://github.com/AntheaLiles/quickViz",
       "relation": "isSupplementTo",
       "scheme": "url"
     }
